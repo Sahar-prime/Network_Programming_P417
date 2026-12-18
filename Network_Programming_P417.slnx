@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Thread/">
+    <Project Path="Thread/Thread/Thread.csproj" Id="7203eda0-877b-4ac9-8955-d51d6de6aef4" />
+    <Project Path="Thread/Thread_2/Thread_2.csproj" Id="7468f085-7b17-4fd9-9d00-d2b407dd4f5b" />
+    <Project Path="Thread/Thread_3/Thread_3.csproj" Id="09d06a59-a283-4f84-9e91-30917ff940b8" />
+  </Folder>
+  <Project Path="Network_Programming/Network_Programming.csproj" Id="44bb645b-8fb3-4393-bdba-24c9b43e3f26" />
+  <Project Path="WinApiWindowAndSoundControl/WinApiWindowAndSoundControl.csproj" Id="c2d5b66f-e12f-4064-8296-ec95f066d5e5" />
+</Solution>
