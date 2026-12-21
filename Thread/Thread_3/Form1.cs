@@ -37,7 +37,8 @@ namespace Thread_3
                 Thread tFile = new Thread(() =>
                 {
                     string path = Path.Combine(Environment.
-                        GetFolderPath(Environment.SpecialFolder.Desktop), "result_gui.txt");
+                        GetFolderPath(Environment.SpecialFolder.Desktop),
+                        "result_gui.txt");
                     using (StreamWriter sw = new StreamWriter(path))
                     {
                         sw.WriteLine($"Min: {min}, Max: {max}, Avg: {avg:F2}");

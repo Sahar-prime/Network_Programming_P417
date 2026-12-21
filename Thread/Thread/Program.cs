@@ -9,7 +9,7 @@
         static void Main(string[] args)
         {
             Console.WriteLine("Выберите задание: ");
-            string choise = Console.ReadLine();
+            string? choise = Console.ReadLine();
             switch (int.Parse(choise))
             {
                 case 1:

@@ -1,9 +1,27 @@
 <Solution>
+  <Folder Name="/DZ/" />
+  <Folder Name="/DZ/DZ_01/">
+    <Project Path="DZ/DZ_01/Console/Console.csproj" Id="637fe387-9c40-44d8-8030-fd10b31d3203" />
+    <Project Path="DZ/DZ_01/WinForms_Task_2/WinForms_Task_2.csproj" />
+  </Folder>
+  <Folder Name="/DZ/DZ_01/WinForms_Task_4/">
+    <Project Path="DZ/DZ_01/WinForms_Task_4/StyleModifierApp/StyleModifierApp.csproj" Id="b6c6d952-b0f0-435b-ac6f-8d58a922573c" />
+    <Project Path="DZ/DZ_01/WinForms_Task_4/TargetControlsApp/TargetControlsApp.csproj" Id="df592857-f847-4df2-b557-16d54d1c4592" />
+  </Folder>
+  <Folder Name="/DZ/DZ_02/">
+    <Project Path="DZ/DZ_02/Console/Console.csproj" Id="03276246-564e-4259-bd91-e442e06cfdbf" />
+    <Project Path="DZ/DZ_02/Console_Task_3/Console_Task_3.csproj" Id="a5a438fe-fdc1-4b9f-bb9d-92e2ebe12d98" />
+    <Project Path="DZ/DZ_02/Console_Task_4/Console_Task_4.csproj" Id="8a742456-7ab9-4cd1-b4cb-766f6eca06fd" />
+  </Folder>
   <Folder Name="/Thread/">
     <Project Path="Thread/Thread/Thread.csproj" Id="7203eda0-877b-4ac9-8955-d51d6de6aef4" />
     <Project Path="Thread/Thread_2/Thread_2.csproj" Id="7468f085-7b17-4fd9-9d00-d2b407dd4f5b" />
     <Project Path="Thread/Thread_3/Thread_3.csproj" Id="09d06a59-a283-4f84-9e91-30917ff940b8" />
   </Folder>
+  <Folder Name="/WinApiWindowAndSoundControl/">
+    <Project Path="WinApiWindowAndSoundControl/Task_2/Task_2.csproj" />
+    <Project Path="WinApiWindowAndSoundControl/Task_4/Task_4.csproj" />
+    <Project Path="WinApiWindowAndSoundControl/WinApiWindowAndSoundControl/WinApiWindowAndSoundControl.csproj" Id="c2d5b66f-e12f-4064-8296-ec95f066d5e5" />
+  </Folder>
   <Project Path="Network_Programming/Network_Programming.csproj" Id="44bb645b-8fb3-4393-bdba-24c9b43e3f26" />
-  <Project Path="WinApiWindowAndSoundControl/WinApiWindowAndSoundControl.csproj" Id="c2d5b66f-e12f-4064-8296-ec95f066d5e5" />
 </Solution>
