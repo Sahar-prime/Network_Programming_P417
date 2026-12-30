@@ -23,6 +23,9 @@
     <Project Path="DZ/DZ_04/DZ_04_01/TestWindow/TestWindow.csproj" />
     <Project Path="DZ/DZ_04/DZ_04_01/WinForms/WinForms.csproj" Id="0507833d-072a-4493-a0b4-162a59370da4" />
   </Folder>
+  <Folder Name="/DZ/DZ_04/DZ_04_02/">
+    <Project Path="DZ/DZ_04/DZ_04_02/ConsoleApp/ConsoleApp.csproj" Id="3390f398-fe8b-469c-8543-27ea13741486" />
+  </Folder>
   <Folder Name="/Practice/" />
   <Folder Name="/Practice/Practice_01/">
     <Project Path="Practice/Practice_01/Console/Console.csproj" Id="05517761-71d0-4098-8a14-bc4f6d9f6741" />
@@ -31,6 +34,12 @@
   <Folder Name="/Practice/Practice_02/">
     <Project Path="Practice/Practice_02/Console/Console.csproj" Id="b5e818e5-0fbf-489f-8bd3-b216a6dc1529" />
     <Project Path="Practice/Practice_02/WinForms/WinForms.csproj" Id="9f15a4a5-ce87-4b27-a3f5-20483b1da195" />
+  </Folder>
+  <Folder Name="/Practice/Practice_03/">
+    <Project Path="Practice/Practice_03/ConsoleApp/ConsoleApp.csproj" Id="62822476-64c5-4df4-baa8-6e8d7686741e" />
+  </Folder>
+  <Folder Name="/Practice/Practice_04/">
+    <Project Path="Practice/Practice_04/ConsoleApp/ConsoleApp.csproj" Id="b3b407b5-9f43-4184-86f9-8f770afd08cf" />
   </Folder>
   <Folder Name="/Thread/">
     <Project Path="Thread/Thread/Thread.csproj" Id="7203eda0-877b-4ac9-8955-d51d6de6aef4" />
